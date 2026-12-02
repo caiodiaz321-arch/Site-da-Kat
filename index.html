@@ -1,15 +1,12 @@
-
 <!DOCTYPE html>
 <html lang="pt-BR">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
     <title>Kat, eu te amo ❤️</title>
 
     <style>
-
         :root {
             --rosa: #e83283;
             --rosa-escuro: #c51e68;
@@ -36,7 +33,7 @@
                     rgba(189, 231, 255, 0.40),
                     rgba(189, 231, 255, 0.58)
                 ),
-                url("foto-kat.webp") center center / cover fixed no-repeat;
+                url("foto-kat.webp.jpeg") center center / cover fixed no-repeat;
         }
 
         /* MENU LATERAL */
@@ -133,7 +130,7 @@
             font-weight: bold;
             font-style: italic;
 
-            text-shadow: 0 2px 12px rgba(255,255,255,0.8);
+            text-shadow: 0 2px 12px rgba(255, 255, 255, 0.8);
 
             margin-bottom: 12px;
         }
@@ -151,7 +148,7 @@
             margin: 18px auto;
             padding: 30px;
 
-            border: 1px solid rgba(255,255,255,0.7);
+            border: 1px solid rgba(255, 255, 255, 0.7);
             border-radius: 22px;
 
             background: rgba(255, 255, 255, 0.83);
@@ -292,9 +289,7 @@
                 font-size: 16px;
             }
         }
-
     </style>
-
 </head>
 
 <body>
@@ -302,189 +297,109 @@
     <!-- MENU LATERAL -->
 
     <aside class="sidebar">
-
         <div class="brand">
-
             Kat, eu te amo ❤️
-
-            <small>
-                Um cantinho feito para nós
-            </small>
-
+            <small>Um cantinho feito para nós</small>
         </div>
 
         <nav class="menu">
-
             <a href="#inicio">🏠 Início</a>
-
             <a href="#contador">💕 Dias namorando</a>
-
             <a href="#mensagem">💌 Nossa mensagem</a>
-
             <a href="#surpresa-area">🎁 Surpresa</a>
-
         </nav>
 
         <div class="sidebar-note">
-
             Cada dia ao seu lado
             <br>
             é um presente. 💗
-
         </div>
-
     </aside>
-
 
     <!-- CONTEÚDO PRINCIPAL -->
 
     <main>
-
         <header class="hero" id="inicio">
-
-            <h1>
-                Kat, eu te amo ❤️
-            </h1>
-
+            <h1>Kat, eu te amo ❤️</h1>
             <div class="subtitle">
-
                 Nossa história, nosso amor
                 e muitos capítulos pela frente.
-
             </div>
-
         </header>
-
 
         <!-- CONTADOR DE NAMORO -->
 
         <section class="content-card" id="contador">
-
-            <h2>
-                Estamos juntos há...
-            </h2>
-
-            <div class="counter" id="dias">
-                —
-            </div>
-
-            <div class="counter-label">
-                dias de namoro 💗
-            </div>
-
-            <div class="date-note">
-
-                Desde 7 de setembro de 2026
-
-            </div>
-
+            <h2>Estamos juntos há...</h2>
+            <div class="counter" id="dias">—</div>
+            <div class="counter-label">dias de namoro 💗</div>
+            <div class="date-note">Desde 7 de setembro de 2026</div>
         </section>
-
 
         <!-- MENSAGEM DE AMOR -->
 
         <section class="content-card" id="mensagem">
-
-            <h2>
-                Uma mensagem para você ❤️
-            </h2>
+            <h2>Uma mensagem para você ❤️</h2>
 
             <p>
-
                 Kat, talvez eu nunca encontre palavras suficientes
                 para explicar o quanto você significa para mim.
                 Mas quero que saiba que sua presença deixa
                 meus dias mais bonitos.
-
             </p>
 
             <p>
-
                 Eu não quero apenas viver momentos felizes ao seu lado.
                 Quero construir histórias, compartilhar sonhos,
                 enfrentar os dias difíceis e comemorar cada pequena conquista.
-
             </p>
 
             <p>
-
                 Quero olhar para você daqui a muitos anos
                 e perceber que, entre tantas escolhas que a vida
                 me permitiu fazer, amar você foi uma das mais bonitas.
-
             </p>
 
             <p>
-
                 Que nunca nos faltem carinho, respeito,
                 parceria e vontade de escolher um ao outro.
-
             </p>
 
-            <h2>
-                Eu escolho você, hoje e sempre! ❤️
-            </h2>
-
+            <h2>Eu escolho você, hoje e sempre! ❤️</h2>
         </section>
-
 
         <!-- SURPRESA -->
 
         <section class="content-card" id="surpresa-area">
+            <h2>Tenho uma surpresa...</h2>
+            <p>Clique no coração para descobrir. 💝</p>
 
-            <h2>
-                Tenho uma surpresa...
-            </h2>
-
-            <p>
-                Clique no coração para descobrir. 💝
-            </p>
-
-            <button
-                class="heart-button"
-                type="button"
-                onclick="mostrarSurpresa()">
-
+            <button class="heart-button" type="button" onclick="mostrarSurpresa()">
                 Abrir minha surpresa ❤️
-
             </button>
 
             <div id="surpresa">
-
                 Se eu pudesse escolher de novo,
                 escolheria você para viver essa história
                 mais uma vez.
 
                 Te amo, Kat! 💗
-
             </div>
-
         </section>
-
     </main>
-
 
     <!-- RODAPÉ -->
 
     <footer>
-
         © 2026 — Feito com amor para Kat.
         Todos os direitos reservados. ❤️
-
     </footer>
-
 
     <!-- JAVASCRIPT -->
 
     <script>
-
-        // DATA DE INÍCIO DO NAMORO
-        // 7 de setembro de 2026
-
         function atualizarContador() {
-
             const inicio = new Date(2026, 8, 7);
-
             const hoje = new Date();
 
             inicio.setHours(0, 0, 0, 0);
@@ -497,42 +412,23 @@
             const elemento = document.getElementById("dias");
 
             if (diferenca < 0) {
-
                 elemento.textContent = "Em breve";
-
             } else {
-
                 elemento.textContent = diferenca + 1;
-
             }
-
         }
-
-
-        // MOSTRAR E ESCONDER SURPRESA
 
         function mostrarSurpresa() {
-
-            const surpresa =
-                document.getElementById("surpresa");
+            const surpresa = document.getElementById("surpresa");
 
             if (surpresa.style.display === "block") {
-
                 surpresa.style.display = "none";
-
             } else {
-
                 surpresa.style.display = "block";
-
             }
-
         }
 
-
-        // EXECUTAR CONTADOR
-
         atualizarContador();
-
     </script>
 
 </body>
